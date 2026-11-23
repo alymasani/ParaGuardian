@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360"><rect width="100%" height="100%" fill="white"/><text x="70.0" y="22.0" font-size="15" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="bold">altitude RMSE by scenario (mean over seeds)</text>
+<line x1="70" x2="960" y1="250.0" y2="250.0" stroke="#e6e6e6"/>
+<text x="64.0" y="254.0" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">0.1</text>
+<line x1="70" x2="960" y1="150.0" y2="150.0" stroke="#e6e6e6"/>
+<text x="64.0" y="154.0" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">1</text>
+<line x1="70" x2="960" y1="50.0" y2="50.0" stroke="#e6e6e6"/>
+<text x="64.0" y="54.0" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">10</text>
+<rect x="76.8" y="161.9" width="17.3" height="88.1" fill="#1f6fd1"/>
+<rect x="95.1" y="161.9" width="17.3" height="88.1" fill="#9a9a9a"/>
+<rect x="113.4" y="161.9" width="17.3" height="88.1" fill="#e8740c"/>
+<text x="104.2" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 104.2 262)">steady_glide</text>
+<rect x="145.3" y="161.9" width="17.3" height="88.1" fill="#1f6fd1"/>
+<rect x="163.6" y="161.9" width="17.3" height="88.1" fill="#9a9a9a"/>
+<rect x="181.8" y="161.9" width="17.3" height="88.1" fill="#e8740c"/>
+<text x="172.7" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 172.7 262)">thermal</text>
+<rect x="213.8" y="161.9" width="17.3" height="88.1" fill="#1f6fd1"/>
+<rect x="232.0" y="161.9" width="17.3" height="88.1" fill="#9a9a9a"/>
+<rect x="250.3" y="161.9" width="17.3" height="88.1" fill="#e8740c"/>
+<text x="241.2" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 241.2 262)">downdraft</text>
+<rect x="282.2" y="161.9" width="17.3" height="88.1" fill="#1f6fd1"/>
+<rect x="300.5" y="161.9" width="17.3" height="88.1" fill="#9a9a9a"/>
+<rect x="318.7" y="161.9" width="17.3" height="88.1" fill="#e8740c"/>
+<text x="309.6" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 309.6 262)">turns</text>
+<rect x="350.7" y="161.9" width="17.3" height="88.1" fill="#1f6fd1"/>
+<rect x="368.9" y="161.9" width="17.3" height="88.1" fill="#9a9a9a"/>
+<rect x="387.2" y="161.9" width="17.3" height="88.1" fill="#e8740c"/>
+<text x="378.1" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 378.1 262)">brake_changes</text>
+<rect x="419.2" y="161.9" width="17.3" height="88.1" fill="#1f6fd1"/>
+<rect x="437.4" y="161.9" width="17.3" height="88.1" fill="#9a9a9a"/>
+<rect x="455.7" y="161.9" width="17.3" height="88.1" fill="#e8740c"/>
+<text x="446.5" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 446.5 262)">imu_bias</text>
+<rect x="487.6" y="161.8" width="17.3" height="88.2" fill="#1f6fd1"/>
+<rect x="505.9" y="161.8" width="17.3" height="88.2" fill="#9a9a9a"/>
+<rect x="524.1" y="161.8" width="17.3" height="88.2" fill="#e8740c"/>
+<text x="515.0" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 515.0 262)">attitude_error</text>
+<rect x="556.1" y="63.6" width="17.3" height="186.4" fill="#1f6fd1"/>
+<rect x="574.3" y="63.6" width="17.3" height="186.4" fill="#9a9a9a"/>
+<rect x="592.6" y="63.6" width="17.3" height="186.4" fill="#e8740c"/>
+<text x="583.5" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 583.5 262)">baro_drift</text>
+<rect x="624.5" y="161.3" width="17.3" height="88.7" fill="#1f6fd1"/>
+<rect x="642.8" y="161.3" width="17.3" height="88.7" fill="#9a9a9a"/>
+<rect x="661.1" y="161.4" width="17.3" height="88.6" fill="#e8740c"/>
+<text x="651.9" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 651.9 262)">gnss_noise</text>
+<rect x="693.0" y="56.5" width="17.3" height="193.5" fill="#1f6fd1"/>
+<rect x="711.3" y="56.5" width="17.3" height="193.5" fill="#9a9a9a"/>
+<rect x="729.5" y="78.5" width="17.3" height="171.5" fill="#e8740c"/>
+<text x="720.4" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 720.4 262)">outages</text>
+<rect x="761.5" y="138.0" width="17.3" height="112.0" fill="#1f6fd1"/>
+<rect x="779.7" y="138.0" width="17.3" height="112.0" fill="#9a9a9a"/>
+<rect x="798.0" y="149.0" width="17.3" height="101.0" fill="#e8740c"/>
+<text x="788.8" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 788.8 262)">outage_brake_release</text>
+<rect x="829.9" y="149.2" width="17.3" height="100.8" fill="#1f6fd1"/>
+<rect x="848.2" y="149.2" width="17.3" height="100.8" fill="#9a9a9a"/>
+<rect x="866.4" y="74.9" width="17.3" height="175.1" fill="#e8740c"/>
+<text x="857.3" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 857.3 262)">outage_airmass_change</text>
+<rect x="898.4" y="94.0" width="17.3" height="156.0" fill="#1f6fd1"/>
+<rect x="916.6" y="94.0" width="17.3" height="156.0" fill="#9a9a9a"/>
+<rect x="934.9" y="94.0" width="17.3" height="156.0" fill="#e8740c"/>
+<text x="925.8" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 925.8 262)">mixed</text>
+<rect x="70" y="50" width="890" height="200" fill="none" stroke="#999"/>
+<rect x="80" y="32" width="12" height="10" fill="#1f6fd1"/>
+<text x="96.0" y="41.0" font-size="11" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="normal">3-state</text>
+<rect x="250" y="32" width="12" height="10" fill="#9a9a9a"/>
+<text x="266.0" y="41.0" font-size="11" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="normal">4-state aero off</text>
+<rect x="420" y="32" width="12" height="10" fill="#e8740c"/>
+<text x="436.0" y="41.0" font-size="11" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="normal">4-state aero on</text>
+<text x="16" y="150.0" font-size="12" fill="#333" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" transform="rotate(-90 16 150.0)">altitude RMSE (m, log scale)</text></svg>

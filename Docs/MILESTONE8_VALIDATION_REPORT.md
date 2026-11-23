@@ -242,3 +242,14 @@ Each case below was a wrong assumption in a NEW Milestone 8 test. None of the 47
 **Production defects found by the new tests (fixed):**
 1. The identity hold never ended after id exhaustion (`EmergencyManager::serviceTransport`).
 2. `GpioStatusLed` skipped writing the first "on" phase.
+
+## Erratum (added 2026-11-22, Milestone 9)
+`Tests/TestFramework.hpp` had a fixed registry of 512 tests and silently ignored any test registered beyond it.
+Milestone 8 brought the total to 515, so the "512/512" figures above executed 512 tests. Three existing W25Q128
+driver tests from Milestone 1 never ran:
+- `w25q_bus_error_propagates`
+- `w25q_read_command_bytes_big_endian_address`
+- `w25q_stuck_busy_times_out`
+
+The registry is now 2,048 entries, and overflowing it fails the run instead of dropping tests. With the limit
+raised, those three tests run and pass.

@@ -25,15 +25,20 @@ struct TestCase {
     TestFn fn;
 };
 
-inline TestCase* registry() { static TestCase cases[512]; return cases; }
+constexpr int kMaxTests = 2048;
+inline TestCase* registry() { static TestCase cases[kMaxTests]; return cases; }
 inline int& registryCount() { static int n = 0; return n; }
 inline bool& currentFailed() { static bool f = false; return f; }
 
 struct Registrar {
     Registrar(const char* name, TestFn fn)
     {
-        if (registryCount() < 512) {
+        if (registryCount() < kMaxTests) {
             registry()[registryCount()++] = TestCase{name, fn};
+        } else {
+            // Never drop a test silently (the old 512 limit did exactly that).
+            std::printf("TEST REGISTRY FULL: '%s' not registered (raise kMaxTests)\n", name);
+            std::exit(2);
         }
     }
 };

@@ -9,6 +9,7 @@
 #   sh Tools/check.sh backend       emergency backend tests (Python 3.9+, stdlib only)
 #   sh Tools/check.sh decoder       flash-log decoder tests (golden vector shared with firmware)
 #   sh Tools/check.sh android       Android JVM tests + lint + debug APK (needs JDK 17 + Android SDK)
+#   sh Tools/check.sh vertical      vertical-estimator benchmark + plots into a temp dir (synthetic flights)
 #   sh Tools/check.sh cubeide       native STM32CubeIDE Debug + Release headless builds of a scratch copy
 #   sh Tools/check.sh all           firmware, backend, decoder (+ android / cubeide when available)
 #
@@ -30,6 +31,7 @@ android()  {
   if ! java -version >/dev/null 2>&1; then echo "android: SKIPPED (no Java runtime; set JAVA_HOME to a JDK 17)"; return 0; fi
   (cd "$ROOT/Android/ParaGuardian" && ./gradlew testDebugUnitTest lintDebug assembleDebug)
 }
+vertical() { sh "$ROOT/Tools/vertical_bench/run.sh" "$TMP/vertical_bench" 3 >/dev/null && tail -n 20 "$TMP/vertical_bench/summary.md"; }
 cubeide()  {
   IDE="${CUBEIDE:-/Applications/STM32CubeIDE.app/Contents/MacOS/STM32CubeIDE}"
   if [ ! -x "$IDE" ]; then echo "cubeide: SKIPPED (STM32CubeIDE not found; set CUBEIDE)"; return 0; fi
@@ -44,7 +46,7 @@ cubeide()  {
 }
 
 case "$STEP" in
-  firmware|plain|tsan|backend|decoder|android|cubeide) "$STEP" ;;
+  firmware|plain|tsan|backend|decoder|android|cubeide|vertical) "$STEP" ;;
   all) firmware; backend; decoder; android; cubeide ;;
   *) sed -n 2,20p "$0"; exit 2 ;;
 esac

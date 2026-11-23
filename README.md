@@ -167,7 +167,7 @@ SANITIZE=0 sh Tests/run_host_tests.sh         # fastest
 CXX=g++ sh Tests/run_host_tests.sh            # choose a compiler
 ```
 
-**Current result: 512/512 passing** under all three modes. Highlights:
+**Current result: 528/528 passing** under all three modes. Highlights:
 - **Simulation scenarios:** sensor, attitude, UKF, flight-safety and crash/emergency scenarios (`Tests/sim/`).
 - **Flash fault injection** with `Tests/mocks/FakeNorFlash.hpp`: power cut at every byte of a journal commit, interrupted erases, bit rot, timeouts, missing flash.
 - **Reset recovery:** each reset test destroys all RAM objects and keeps only the fake flash. It covers resets during the countdown, during transmission, after phone acceptance, after delivery and during cancellation, and checks that incident IDs stay unique across 25 boots.
@@ -273,7 +273,7 @@ STM32CubeIDE cannot run on hosted runners, so the native firmware build stays a 
 | Audio (PCM tones) / LED | implemented, host-tested | I2S/SAI, amplifier and LED pins unknown |
 | IMU FIFO impact capture | decoder + bounded drain tested | not enabled until the registers are confirmed and it is measured |
 | Watchdog | supervision policy tested | IWDG not enabled |
-| Paraglider aerodynamic process model | **not started** (next phase) | needs flight data |
+| Kinematic vertical estimator `[h, v, b]` + experimental air-mass `[.., w]` | implemented, synthetic-benchmarked; not wired into firmware; aero correction off by default | needs real flight logs |
 
 The step-by-step bring-up list is in [Docs/MILESTONE8_HARDWARE_BRINGUP.md](Docs/MILESTONE8_HARDWARE_BRINGUP.md).
 
@@ -288,6 +288,7 @@ The step-by-step bring-up list is in [Docs/MILESTONE8_HARDWARE_BRINGUP.md](Docs/
 | M5 flight state and landing safety | `FLIGHT_LANDING_DESIGN.md`, `_VALIDATION_REPORT.md`, `_WALKTHROUGH.txt` |
 | M6 crash detection and emergency | `CRASH_EMERGENCY_DESIGN.md`, `_VALIDATION_REPORT.md`, `_WALKTHROUGH.txt` |
 | M7 BLE and Android | `BLE_ANDROID_ARCHITECTURE.md`, `_VALIDATION_REPORT.md`, `_HARDWARE_INTEGRATION.md`, `_WALKTHROUGH.txt` |
+| M9 kinematic vertical estimator + experimental air-mass model (not in firmware yet) | `VERTICAL_KINEMATIC_ESTIMATOR.md`, benchmark in `Docs/vertical_benchmark/` (`sh Tools/vertical_bench/run.sh`) |
 | M8 reliability, storage, delivery, power | `MILESTONE8_SOFTWARE_RELIABILITY_DESIGN.md`, `_VALIDATION_REPORT.md`, `_WALKTHROUGH.txt`, `_HARDWARE_BRINGUP.md`, `_GIT_SUMMARY.md` |
 | Cross-cutting | `HARDWARE_INTEGRATION_TODO.md`, `RTOS_TIMING_ANALYSIS.md`, per-milestone `*_GIT_SUMMARY.md` |
 

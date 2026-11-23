@@ -1,0 +1,181 @@
+scenario,seed,mode,length_s,h_end,v_end,h_max,v_max
+outages,1,3-state,5.0,0.7317,0.1108,0.7317,0.1108
+outages,1,3-state,10.0,0.7094,0.0226,0.7094,0.0777
+outages,1,3-state,30.0,11.3294,1.9904,16.7981,1.9904
+outages,1,3-state,10.0,0.8413,0.0435,1.0341,0.0603
+outages,1,4-state aero off,5.0,0.7317,0.1108,0.7317,0.1108
+outages,1,4-state aero off,10.0,0.7090,0.0225,0.7090,0.0777
+outages,1,4-state aero off,30.0,11.3314,1.9903,16.7997,1.9903
+outages,1,4-state aero off,10.0,0.8422,0.0433,1.0342,0.0603
+outages,1,4-state aero on,5.0,0.9887,0.1854,0.9887,0.1854
+outages,1,4-state aero on,10.0,0.8753,0.0458,0.8753,0.0835
+outages,1,4-state aero on,30.0,26.9114,0.5343,27.3210,1.1597
+outages,1,4-state aero on,10.0,1.2153,0.0088,1.2153,0.0584
+outages,2,3-state,5.0,0.0872,0.0311,0.1873,0.0358
+outages,2,3-state,10.0,0.7407,0.1743,0.7407,0.1904
+outages,2,3-state,30.0,72.6682,4.5869,72.6682,4.8291
+outages,2,3-state,10.0,1.5465,0.0907,1.5465,0.1029
+outages,2,4-state aero off,5.0,0.0870,0.0311,0.1873,0.0358
+outages,2,4-state aero off,10.0,0.7413,0.1743,0.7413,0.1904
+outages,2,4-state aero off,30.0,72.6628,4.5866,72.6628,4.8288
+outages,2,4-state aero off,10.0,1.5450,0.0904,1.5450,0.1027
+outages,2,4-state aero on,5.0,0.0205,0.0705,0.1875,0.0740
+outages,2,4-state aero on,10.0,0.5092,0.1573,0.5092,0.1736
+outages,2,4-state aero on,30.0,31.7976,1.7866,31.7976,2.7569
+outages,2,4-state aero on,10.0,1.7457,0.0994,1.7457,0.1200
+outages,3,3-state,5.0,0.2102,0.0711,0.2102,0.0877
+outages,3,3-state,10.0,0.4064,0.1336,0.4064,0.1521
+outages,3,3-state,30.0,124.3682,7.6764,124.3682,7.7230
+outages,3,3-state,10.0,5.8797,0.8488,5.8797,0.8501
+outages,3,4-state aero off,5.0,0.2101,0.0711,0.2101,0.0877
+outages,3,4-state aero off,10.0,0.4067,0.1336,0.4067,0.1522
+outages,3,4-state aero off,30.0,124.3741,7.6768,124.3741,7.7234
+outages,3,4-state aero off,10.0,5.8795,0.8489,5.8795,0.8501
+outages,3,4-state aero on,5.0,0.1094,0.0233,0.1094,0.0704
+outages,3,4-state aero on,10.0,0.0657,0.0657,0.3496,0.0982
+outages,3,4-state aero on,30.0,53.5484,2.8743,53.5484,3.8385
+outages,3,4-state aero on,10.0,4.2500,0.5372,4.2500,0.5391
+outages,4,3-state,5.0,0.4705,0.0492,0.4705,0.0864
+outages,4,3-state,10.0,1.0216,0.1594,1.0216,0.1754
+outages,4,3-state,30.0,36.7009,1.6112,36.7009,1.6112
+outages,4,3-state,10.0,0.8263,0.5389,1.6353,0.5389
+outages,4,4-state aero off,5.0,0.4706,0.0492,0.4706,0.0864
+outages,4,4-state aero off,10.0,1.0213,0.1593,1.0213,0.1753
+outages,4,4-state aero off,30.0,36.6844,1.6101,36.6844,1.6101
+outages,4,4-state aero off,10.0,0.8263,0.5389,1.6353,0.5389
+outages,4,4-state aero on,5.0,0.1915,0.0241,0.2297,0.0660
+outages,4,4-state aero on,10.0,1.2281,0.2058,1.2281,0.2069
+outages,4,4-state aero on,30.0,8.9896,0.2762,10.8929,0.9381
+outages,4,4-state aero on,10.0,0.3729,0.3270,1.6346,0.3270
+outages,5,3-state,5.0,0.4939,0.0834,0.4939,0.1010
+outages,5,3-state,10.0,0.9003,0.0696,0.9003,0.0696
+outages,5,3-state,30.0,32.6408,1.2572,32.6408,2.3446
+outages,5,3-state,10.0,0.5962,0.1250,1.0701,0.1250
+outages,5,4-state aero off,5.0,0.4939,0.0834,0.4939,0.1010
+outages,5,4-state aero off,10.0,0.9003,0.0696,0.9003,0.0696
+outages,5,4-state aero off,30.0,32.6434,1.2574,32.6434,2.3447
+outages,5,4-state aero off,10.0,0.5962,0.1251,1.0702,0.1251
+outages,5,4-state aero on,5.0,0.8096,0.1756,0.8096,0.1910
+outages,5,4-state aero on,10.0,0.7276,0.0347,0.7276,0.0550
+outages,5,4-state aero on,30.0,8.5456,0.0668,17.5549,1.4747
+outages,5,4-state aero on,10.0,1.1052,0.0487,1.2168,0.0661
+outages,6,3-state,5.0,0.1818,0.0385,0.1818,0.0551
+outages,6,3-state,10.0,0.5158,0.1209,0.5158,0.1212
+outages,6,3-state,30.0,5.1555,0.9193,6.2453,1.0191
+outages,6,3-state,10.0,4.3913,0.5794,4.3913,0.5866
+outages,6,4-state aero off,5.0,0.1816,0.0384,0.1816,0.0551
+outages,6,4-state aero off,10.0,0.5155,0.1209,0.5155,0.1212
+outages,6,4-state aero off,30.0,5.1509,0.9190,6.2446,1.0190
+outages,6,4-state aero off,10.0,4.3914,0.5795,4.3914,0.5866
+outages,6,4-state aero on,5.0,0.6304,0.1594,0.6304,0.1698
+outages,6,4-state aero on,10.0,0.1556,0.0060,0.1556,0.0693
+outages,6,4-state aero on,30.0,13.2292,1.0643,16.9319,1.3320
+outages,6,4-state aero on,10.0,3.8225,0.5017,3.8225,0.5100
+outages,7,3-state,5.0,0.4267,0.0029,0.4267,0.0590
+outages,7,3-state,10.0,1.7417,0.1882,1.7417,0.2020
+outages,7,3-state,30.0,31.2066,2.8808,42.6079,3.3352
+outages,7,3-state,10.0,1.9706,0.2103,1.9706,0.2123
+outages,7,4-state aero off,5.0,0.4267,0.0030,0.4267,0.0590
+outages,7,4-state aero off,10.0,1.7420,0.1882,1.7420,0.2020
+outages,7,4-state aero off,30.0,31.2215,2.8799,42.6162,3.3356
+outages,7,4-state aero off,10.0,1.9708,0.2104,1.9708,0.2124
+outages,7,4-state aero on,5.0,0.1834,0.0640,0.2788,0.0644
+outages,7,4-state aero on,10.0,1.6446,0.1795,1.6446,0.1943
+outages,7,4-state aero on,30.0,26.3096,1.7446,27.9179,2.0717
+outages,7,4-state aero on,10.0,2.5877,0.2781,2.5877,0.2801
+outages,8,3-state,5.0,0.4561,0.0813,0.4561,0.0890
+outages,8,3-state,10.0,0.7343,0.0591,0.7343,0.0791
+outages,8,3-state,30.0,15.2809,0.5009,15.9848,0.8584
+outages,8,3-state,10.0,0.7085,0.0361,0.9680,0.0665
+outages,8,4-state aero off,5.0,0.4560,0.0813,0.4560,0.0890
+outages,8,4-state aero off,10.0,0.7346,0.0591,0.7346,0.0791
+outages,8,4-state aero off,30.0,15.2834,0.5007,15.9871,0.8584
+outages,8,4-state aero off,10.0,0.7075,0.0362,0.9680,0.0666
+outages,8,4-state aero on,5.0,0.6558,0.1330,0.6558,0.1402
+outages,8,4-state aero on,10.0,0.4224,0.0199,0.4430,0.0459
+outages,8,4-state aero on,30.0,23.0339,0.1288,23.0339,1.1328
+outages,8,4-state aero on,10.0,1.3496,0.0753,1.3496,0.0765
+outages,9,3-state,5.0,0.2969,0.0679,0.2969,0.0714
+outages,9,3-state,10.0,1.8402,0.1787,1.8402,0.1787
+outages,9,3-state,30.0,41.4497,3.5436,41.4497,3.5445
+outages,9,3-state,10.0,4.3453,0.5832,4.3453,0.5851
+outages,9,4-state aero off,5.0,0.2970,0.0679,0.2970,0.0714
+outages,9,4-state aero off,10.0,1.8409,0.1788,1.8409,0.1788
+outages,9,4-state aero off,30.0,41.4464,3.5434,41.4464,3.5443
+outages,9,4-state aero off,10.0,4.3449,0.5830,4.3449,0.5849
+outages,9,4-state aero on,5.0,0.5745,0.1477,0.5745,0.1499
+outages,9,4-state aero on,10.0,1.3677,0.1389,1.3677,0.1389
+outages,9,4-state aero on,30.0,17.4569,1.6345,18.7623,1.8620
+outages,9,4-state aero on,10.0,3.8206,0.4992,3.8206,0.5012
+outages,10,3-state,5.0,0.4865,0.0993,0.8674,0.1080
+outages,10,3-state,10.0,2.4623,0.2562,2.4623,0.2583
+outages,10,3-state,30.0,76.6435,4.3550,76.6435,4.3550
+outages,10,3-state,10.0,2.0913,0.0835,2.0913,0.1369
+outages,10,4-state aero off,5.0,0.4867,0.0992,0.8674,0.1080
+outages,10,4-state aero off,10.0,2.4623,0.2563,2.4623,0.2583
+outages,10,4-state aero off,30.0,76.6487,4.3553,76.6487,4.3553
+outages,10,4-state aero off,10.0,2.0912,0.0834,2.0912,0.1369
+outages,10,4-state aero on,5.0,0.8735,0.0219,0.8735,0.0733
+outages,10,4-state aero on,10.0,1.6945,0.1443,1.6945,0.1631
+outages,10,4-state aero on,30.0,41.5417,2.0388,41.5417,2.4307
+outages,10,4-state aero on,10.0,1.3270,0.0268,1.5243,0.1053
+outage_brake_release,1,3-state,30.0,0.5726,0.1518,0.7839,0.1627
+outage_brake_release,1,4-state aero off,30.0,0.5720,0.1518,0.7840,0.1627
+outage_brake_release,1,4-state aero on,30.0,1.7588,0.2648,2.2114,0.3218
+outage_brake_release,2,3-state,30.0,7.1237,0.4139,7.1237,0.4141
+outage_brake_release,2,4-state aero off,30.0,7.1215,0.4137,7.1215,0.4140
+outage_brake_release,2,4-state aero on,30.0,3.9048,0.2170,3.9048,0.3971
+outage_brake_release,3,3-state,30.0,6.9156,0.5012,6.9156,0.5012
+outage_brake_release,3,4-state aero off,30.0,6.9163,0.5012,6.9163,0.5012
+outage_brake_release,3,4-state aero on,30.0,3.1572,0.2328,3.3883,0.4281
+outage_brake_release,4,3-state,30.0,3.0876,0.0616,3.0876,0.1752
+outage_brake_release,4,4-state aero off,30.0,3.0860,0.0615,3.0860,0.1752
+outage_brake_release,4,4-state aero on,30.0,4.8569,0.1941,4.8569,0.2998
+outage_brake_release,5,3-state,30.0,4.1004,0.2453,4.1004,0.2497
+outage_brake_release,5,4-state aero off,30.0,4.1011,0.2453,4.1011,0.2497
+outage_brake_release,5,4-state aero on,30.0,0.7803,0.0211,2.5355,0.3323
+outage_brake_release,6,3-state,30.0,4.0170,0.3000,4.0170,0.3012
+outage_brake_release,6,4-state aero off,30.0,4.0178,0.3001,4.0178,0.3012
+outage_brake_release,6,4-state aero on,30.0,1.4850,0.1599,1.6310,0.3081
+outage_brake_release,7,3-state,30.0,9.4381,0.6030,9.4381,0.6030
+outage_brake_release,7,4-state aero off,30.0,9.4374,0.6030,9.4374,0.6030
+outage_brake_release,7,4-state aero on,30.0,2.6888,0.0333,4.3854,0.4594
+outage_brake_release,8,3-state,30.0,3.2993,0.2525,3.2993,0.2700
+outage_brake_release,8,4-state aero off,30.0,3.2997,0.2526,3.2997,0.2700
+outage_brake_release,8,4-state aero on,30.0,0.3700,0.0548,1.5526,0.2160
+outage_brake_release,9,3-state,30.0,7.7110,0.3841,7.7110,0.3940
+outage_brake_release,9,4-state aero off,30.0,7.7130,0.3842,7.7130,0.3941
+outage_brake_release,9,4-state aero on,30.0,4.9470,0.1398,5.3176,0.5212
+outage_brake_release,10,3-state,30.0,10.7873,0.6347,10.7873,0.6379
+outage_brake_release,10,4-state aero off,30.0,10.7861,0.6347,10.7861,0.6378
+outage_brake_release,10,4-state aero on,30.0,2.4986,0.0891,3.1675,0.3441
+outage_airmass_change,1,3-state,30.0,0.8198,0.0652,0.8244,0.0961
+outage_airmass_change,1,4-state aero off,30.0,0.8178,0.0651,0.8244,0.0959
+outage_airmass_change,1,4-state aero on,30.0,32.9790,1.9364,32.9790,1.9377
+outage_airmass_change,2,3-state,30.0,7.3417,0.5312,7.3417,0.5312
+outage_airmass_change,2,4-state aero off,30.0,7.3323,0.5305,7.3323,0.5305
+outage_airmass_change,2,4-state aero on,30.0,29.8964,1.6840,29.8964,1.6931
+outage_airmass_change,3,3-state,30.0,6.4333,0.2856,6.4333,0.3051
+outage_airmass_change,3,4-state aero off,30.0,6.4320,0.2855,6.4320,0.3050
+outage_airmass_change,3,4-state aero on,30.0,28.5243,1.7470,28.5243,1.7478
+outage_airmass_change,4,3-state,30.0,2.5674,0.0961,2.5674,0.1384
+outage_airmass_change,4,4-state aero off,30.0,2.5658,0.0960,2.5658,0.1383
+outage_airmass_change,4,4-state aero on,30.0,33.5558,1.8813,33.5558,1.8869
+outage_airmass_change,5,3-state,30.0,2.5317,0.0894,2.5317,0.1158
+outage_airmass_change,5,4-state aero off,30.0,2.5301,0.0893,2.5301,0.1158
+outage_airmass_change,5,4-state aero on,30.0,34.6610,1.9673,34.6610,1.9673
+outage_airmass_change,6,3-state,30.0,2.3138,0.0123,2.3143,0.1488
+outage_airmass_change,6,4-state aero off,30.0,2.3137,0.0124,2.3141,0.1488
+outage_airmass_change,6,4-state aero on,30.0,29.7973,1.8670,29.7973,1.8670
+outage_airmass_change,7,3-state,30.0,0.8436,0.0434,0.9362,0.1079
+outage_airmass_change,7,4-state aero off,30.0,0.8478,0.0431,0.9397,0.1080
+outage_airmass_change,7,4-state aero on,30.0,30.1119,1.7972,30.1119,1.7993
+outage_airmass_change,8,3-state,30.0,2.0113,0.1806,2.0113,0.1861
+outage_airmass_change,8,4-state aero off,30.0,2.0122,0.1806,2.0122,0.1862
+outage_airmass_change,8,4-state aero on,30.0,30.5376,1.7548,30.5376,1.7675
+outage_airmass_change,9,3-state,30.0,2.9127,0.1559,2.9127,0.1641
+outage_airmass_change,9,4-state aero off,30.0,2.9148,0.1560,2.9148,0.1642
+outage_airmass_change,9,4-state aero on,30.0,30.4344,1.7083,30.4344,1.7342
+outage_airmass_change,10,3-state,30.0,6.2761,0.4485,6.2761,0.4563
+outage_airmass_change,10,4-state aero off,30.0,6.2767,0.4486,6.2767,0.4563
+outage_airmass_change,10,4-state aero on,30.0,33.1110,1.9159,33.1110,1.9197

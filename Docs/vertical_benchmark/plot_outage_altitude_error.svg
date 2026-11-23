@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360"><rect width="100%" height="100%" fill="white"/><text x="70.0" y="22.0" font-size="15" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="bold">altitude error at the END of each baro+GNSS outage (mean over seeds, log scale)</text>
+<line x1="70" x2="960" y1="250.0" y2="250.0" stroke="#e6e6e6"/>
+<text x="64.0" y="254.0" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">0.1</text>
+<line x1="70" x2="960" y1="183.3" y2="183.3" stroke="#e6e6e6"/>
+<text x="64.0" y="187.3" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">1</text>
+<line x1="70" x2="960" y1="116.7" y2="116.7" stroke="#e6e6e6"/>
+<text x="64.0" y="120.7" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">10</text>
+<line x1="70" x2="960" y1="50.0" y2="50.0" stroke="#e6e6e6"/>
+<text x="64.0" y="54.0" font-size="11" text-anchor="end" fill="#555" font-family="Helvetica,Arial,sans-serif" font-weight="normal">100</text>
+<rect x="84.8" y="211.0" width="38.6" height="39.0" fill="#1f6fd1"/>
+<rect x="124.4" y="211.0" width="38.6" height="39.0" fill="#9a9a9a"/>
+<rect x="163.9" y="203.2" width="38.6" height="46.8" fill="#e8740c"/>
+<text x="144.2" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 144.2 262)">outages #1 (5s)</text>
+<rect x="233.2" y="180.4" width="38.6" height="69.6" fill="#1f6fd1"/>
+<rect x="272.7" y="180.4" width="38.6" height="69.6" fill="#9a9a9a"/>
+<rect x="312.3" y="187.4" width="38.6" height="62.6" fill="#e8740c"/>
+<text x="292.5" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 292.5 262)">outages #2 (10s)</text>
+<rect x="381.5" y="73.3" width="38.6" height="176.7" fill="#1f6fd1"/>
+<rect x="421.1" y="73.3" width="38.6" height="176.7" fill="#9a9a9a"/>
+<rect x="460.6" y="90.0" width="38.6" height="160.0" fill="#e8740c"/>
+<text x="440.8" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 440.8 262)">outages #3 (30s)</text>
+<rect x="529.8" y="159.0" width="38.6" height="91.0" fill="#1f6fd1"/>
+<rect x="569.4" y="159.0" width="38.6" height="91.0" fill="#9a9a9a"/>
+<rect x="608.9" y="161.0" width="38.6" height="89.0" fill="#e8740c"/>
+<text x="589.2" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 589.2 262)">outages #4 (10s)</text>
+<rect x="678.2" y="132.9" width="38.6" height="117.1" fill="#1f6fd1"/>
+<rect x="717.7" y="132.9" width="38.6" height="117.1" fill="#9a9a9a"/>
+<rect x="757.3" y="155.2" width="38.6" height="94.8" fill="#e8740c"/>
+<text x="737.5" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 737.5 262)">outage_brake_release #1 (30s)</text>
+<rect x="826.5" y="147.9" width="38.6" height="102.1" fill="#1f6fd1"/>
+<rect x="866.1" y="147.9" width="38.6" height="102.1" fill="#9a9a9a"/>
+<rect x="905.6" y="83.6" width="38.6" height="166.4" fill="#e8740c"/>
+<text x="885.8" y="262" font-size="11" fill="#333" text-anchor="end" font-family="Helvetica,Arial,sans-serif" transform="rotate(-35 885.8 262)">outage_airmass_change #1 (30s)</text>
+<rect x="70" y="50" width="890" height="200" fill="none" stroke="#999"/>
+<rect x="80" y="32" width="12" height="10" fill="#1f6fd1"/>
+<text x="96.0" y="41.0" font-size="11" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="normal">3-state</text>
+<rect x="250" y="32" width="12" height="10" fill="#9a9a9a"/>
+<text x="266.0" y="41.0" font-size="11" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="normal">4-state aero off</text>
+<rect x="420" y="32" width="12" height="10" fill="#e8740c"/>
+<text x="436.0" y="41.0" font-size="11" text-anchor="start" fill="#222" font-family="Helvetica,Arial,sans-serif" font-weight="normal">4-state aero on</text>
+<text x="16" y="150.0" font-size="12" fill="#333" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" transform="rotate(-90 16 150.0)">|h error| at outage end (m)</text></svg>
