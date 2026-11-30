@@ -57,7 +57,7 @@ Course deliverables are kept in the Claude project's shared folder, **not in thi
 | Interim Design Report software figures 1–7, Table 1, captions, traceability | `Report_Assets/Software_Diagrams/` |
 | Sensor-fusion concept study (synthetic) | `Report_Assets/Software_Diagrams/Sensor_Fusion_Concept_Study/` |
 | Aerodynamic model audit scripts | `aero-audit/` |
-| Software Interim Design Presentation (team deck, software slides 8–18) | `Software_Presentation/` |
+| Software Interim Design Presentation (team deck, software slides 8–16) | `Software_Presentation/` |
 
 The Interim Design Report text and an approved Garmin/ParaGuardian logo are **not** in the repository or the shared folder.
 
@@ -88,3 +88,10 @@ The Interim Design Report text and an approved Garmin/ParaGuardian logo are **no
 **Verified:** every number on the new slides matches `Docs/VERTICAL_KINEMATIC_ESTIMATOR.md` or the audit output `aero-audit/out_pa.txt`; OOXML validator passes; every software slide was inspected visually.
 
 **Not verified / incomplete:** the public IGC flights are not ParaGuardian sensor data, and the outage benchmark is synthetic. No ParaGuardian flight data exists. Still not checked against the Interim Design Report text.
+
+### 30 Nov 2026 (afternoon): results-focused trim of the presentation
+
+**Generated:** team deck regenerated as 28 slides; software section is slides 8–16. Removed the KF/EKF/UKF comparison (already presented at the Progress Review) and the separate FreeRTOS slide (key facts merged into Embedded Architecture). Rationale text on Sensor Fusion, Physics Model and Embedded Architecture replaced with final-design facts and verified results. Speaker notes now 837 words, about 5 min 20 s.
+
+**Verified:** OOXML validator passes; changed slides inspected visually; no remaining text about filter alternatives. No new technical claims were added.
+
