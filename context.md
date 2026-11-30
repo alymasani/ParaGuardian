@@ -57,7 +57,7 @@ Course deliverables are kept in the Claude project's shared folder, **not in thi
 | Interim Design Report software figures 1–7, Table 1, captions, traceability | `Report_Assets/Software_Diagrams/` |
 | Sensor-fusion concept study (synthetic) | `Report_Assets/Software_Diagrams/Sensor_Fusion_Concept_Study/` |
 | Aerodynamic model audit scripts | `aero-audit/` |
-| Software Interim Design Presentation | `Software_Presentation/` |
+| Software Interim Design Presentation (team deck, software slides 8–18) | `Software_Presentation/` |
 
 The Interim Design Report text and an approved Garmin/ParaGuardian logo are **not** in the repository or the shared folder.
 
@@ -80,3 +80,11 @@ The Interim Design Report text and an approved Garmin/ParaGuardian logo are **no
 - The slides could not be checked against the Interim Design Report itself (not available). Check terminology and section numbers against the final report before presenting.
 - This file did not exist before this date; it was created from the README and `Docs/`.
 - No hardware, real-time, BLE, messaging or flight claims are made; none of these have been tested.
+
+### 30 Nov 2026 (later): presentation visual redesign and physics-model slides
+
+**Generated** (project shared folder, `Software_Presentation/`): `ParaGuardian_Interim_Presentation.pptx` (+ PDF) regenerated as 30 slides. Software section is slides 8–18. Diagrams and charts were redrawn in a schematic style within the team template. Two new slides follow Sensor Fusion: "Software — Physics Model" (constant-acceleration model in firmware; kinematic `[h, v, b]` model built but not in firmware; air-mass/polar correction experimental and off) and "Software — Testing the Aerodynamic Model" (aero-audit forecast errors on 15 public IGC flights; M9 30 s outage benchmark). Speaker notes and design summary updated; build script `build_v2.js`.
+
+**Verified:** every number on the new slides matches `Docs/VERTICAL_KINEMATIC_ESTIMATOR.md` or the audit output `aero-audit/out_pa.txt`; OOXML validator passes; every software slide was inspected visually.
+
+**Not verified / incomplete:** the public IGC flights are not ParaGuardian sensor data, and the outage benchmark is synthetic. No ParaGuardian flight data exists. Still not checked against the Interim Design Report text.
