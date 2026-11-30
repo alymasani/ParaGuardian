@@ -69,6 +69,7 @@ The Interim Design Report text and an approved Garmin/ParaGuardian logo are **no
 - `ParaGuardian_Software_Interim_Presentation.pptx`: 5 main slides (system overview, sensor fusion, embedded architecture, flight safety and emergency response, progress and next steps) and 3 backup slides (KF/EKF/UKF, FreeRTOS priorities, validation and UKF simulation results). Native, editable shapes, tables and charts; speaker notes on every slide.
 - `Software_Presentation_Speaker_Notes.md` (about 4 minutes), `Software_Presentation_Design_Summary.md` (sources, assumptions, discrepancies), `ParaGuardian_Software_Interim_Presentation.pdf`, and `Slide_Previews/` (one PNG per slide).
 - The build script (`build.js`, pptxgenjs) is in `Software_Presentation/Editable_Sources/`.
+- Same day, merged into the team template: `ParaGuardian_Interim_Presentation.pptx` (+ PDF), 28 slides. The software section is slides 8–16: a Software banner, then 8 software slides in the template's style; the former backup slides no longer say "Backup". It replaces the template's two software placeholder slides, fills the software card on "Semester Results Summary" (slide 22), and renumbers the later slides. Rebuild with `Editable_Sources/runfull.sh`.
 
 **Verified:**
 - Every technical statement and number on the slides was checked against the files listed in §3 and §4.
