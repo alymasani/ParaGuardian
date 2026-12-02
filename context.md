@@ -57,7 +57,7 @@ Course deliverables are kept in the Claude project's shared folder, **not in thi
 | Interim Design Report software figures 1–7, Table 1, captions, traceability | `Report_Assets/Software_Diagrams/` |
 | Sensor-fusion concept study (synthetic) | `Report_Assets/Software_Diagrams/Sensor_Fusion_Concept_Study/` |
 | Aerodynamic model audit scripts | `aero-audit/` |
-| Software Interim Design Presentation (team deck, software slides 8–16) | `Software_Presentation/` |
+| Software Interim Design Presentation (team deck: software slides 15–22, verification plan slide 38) | `Software_Presentation/` |
 
 The Interim Design Report text and an approved Garmin/ParaGuardian logo are **not** in the repository or the shared folder.
 
@@ -94,4 +94,10 @@ The Interim Design Report text and an approved Garmin/ParaGuardian logo are **no
 **Generated:** team deck regenerated as 28 slides; software section is slides 8–16. Removed the KF/EKF/UKF comparison (already presented at the Progress Review) and the separate FreeRTOS slide (key facts merged into Embedded Architecture). Rationale text on Sensor Fusion, Physics Model and Embedded Architecture replaced with final-design facts and verified results. Speaker notes now 837 words, about 5 min 20 s.
 
 **Verified:** OOXML validator passes; changed slides inspected visually; no remaining text about filter alternatives. No new technical claims were added.
+
+### 1 Dec 2026: conceptual/detailed structure and software verification plan
+
+**Generated:** rebuilt the software section of the team's current deck (47 slides) to match Electrical: one "Software — Conceptual Design" slide (what we chose per function and why), then "Detailed Design A–F" (overview, embedded architecture, sensor fusion, physics model, testing the physics model, flight safety and emergency). Removed the KF/EKF/UKF, FreeRTOS, progress and validation slides. Filled "Prototype & Verification Plan - Software" (slide 38) with a three-phase prototyping plan and a verification plan based on `Docs/MILESTONE8_HARDWARE_BRINGUP.md`. Speaker notes are 613 words (about 4 to 4½ minutes).
+
+**Verified:** OOXML validator passes; non-software slides are unchanged apart from page numbers; every changed slide was inspected. The verification plan lists planned tests only; none of them have been run.
 
