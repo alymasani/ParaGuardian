@@ -1,0 +1,46 @@
+{
+  "seeds": "tuning 1000-1009 only (held-out 5000-5099 not run before freezing)",
+  "scenarios": [
+    "S02",
+    "S05",
+    "S11",
+    "S18",
+    "S19",
+    "S24"
+  ],
+  "rules": {
+    "C/E qbp and GNSS-height floor": "min mean h_rmse",
+    "D qAcc, qBa; C qba": "min mean v_rmse",
+    "D magnetometer sigma": "min mean yaw_rmse"
+  },
+  "round1_choices": {
+    "C.qbp": 2.5e-05,
+    "E.qBp": 2.5e-05,
+    "C.qba": 1e-05,
+    "D.qAcc": 0.08,
+    "D.qBa": 1e-06,
+    "D.magSigmaRad": 0.2
+  },
+  "round2": "joint grid qbp x GNSS-height floor for C and E (interaction seen in round 1)",
+  "frozen": {
+    "C": {
+      "qba": 1e-05,
+      "qbp": 2.5e-05,
+      "gnssHMinSigma": 20.0
+    },
+    "D_E_shared": {
+      "qAcc": 0.08,
+      "qBa": 1e-06,
+      "magSigmaRad": 0.2
+    },
+    "E": {
+      "qBp": 2.5e-05,
+      "gnssVMinSigma": 20.0
+    }
+  },
+  "notes": [
+    "GNSS-height floor 20 m and qbp 2.5e-5 sit at/near the grid boundary; differences across the top of round 2 are <0.01 m (noise level).",
+    "E uses the D values for the shared ESKF core so that D vs E isolates the barometer-bias state.",
+    "A (production) and B (Milestone 9) are unchanged; their parameters were not tuned here."
+  ]
+}

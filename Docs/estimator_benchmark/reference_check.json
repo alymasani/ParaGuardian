@@ -1,0 +1,64 @@
+{
+  "lkf_discretisation_vs_van_loan": {
+    "max_abs_F_err": 0.0,
+    "max_rel_Q_err": 2.1684042982032387e-16,
+    "passed": true
+  },
+  "lkf_cpp_trace_replay": {
+    "events": 32963,
+    "max_rel_state_err": 3.7738562275180243e-13,
+    "max_rel_cov_err": 6.549211533875742e-15,
+    "outcome_mismatches": 0,
+    "aligned": true,
+    "passed": true
+  },
+  "eskf_jacobian_vs_numerical": {
+    "max_rel_jacobian_err": 7.105427357601e-05,
+    "passed": true
+  },
+  "eskf_qd_vs_van_loan": {
+    "dt_0.001": {
+      "max_abs_phi_err": 1.241941669088788e-09,
+      "max_rel_qd_err": 1.6666666669020633e-07
+    },
+    "dt_0.005": {
+      "max_abs_phi_err": 1.5528196783693537e-07,
+      "max_rel_qd_err": 4.1666666813788905e-06
+    },
+    "dt_0.01": {
+      "max_abs_phi_err": 1.2426479224943318e-06,
+      "max_rel_qd_err": 1.6666666902062836e-05
+    },
+    "dt_0.05": {
+      "max_abs_phi_err": 0.00015572110504269223,
+      "max_rel_qd_err": 0.0004166668138006112
+    },
+    "passed": true
+  },
+  "lkf_observability_rank": {
+    "baro": 3,
+    "baro_gnssH": 4,
+    "baro_gnssV": 3,
+    "gnssV": 2,
+    "all": 4
+  },
+  "eskf15_observability": {
+    "straight_gnss_baro": {
+      "rank": 11,
+      "min_singular_ratio": 0.0
+    },
+    "straight_gnss_baro_mag": {
+      "rank": 13,
+      "min_singular_ratio": 2.113761190396942e-17
+    },
+    "turn_gnss_baro": {
+      "rank": 12,
+      "min_singular_ratio": 1.0099704690166972e-17
+    },
+    "turn_gnss_baro_mag": {
+      "rank": 13,
+      "min_singular_ratio": 2.0732219923726978e-17
+    }
+  },
+  "all_passed": true
+}
