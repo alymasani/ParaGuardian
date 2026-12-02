@@ -101,3 +101,18 @@ The Interim Design Report text and an approved Garmin/ParaGuardian logo are **no
 
 **Verified:** OOXML validator passes; non-software slides are unchanged apart from page numbers; every changed slide was inspected. The verification plan lists planned tests only; none of them have been run.
 
+### 2 Dec 2026: software-revised presentation (deeper detailed design)
+
+**Generated** (project shared folder, `Software_Presentation/`): `ParaGuardian_Interim_Presentation_Software_Revised.pptx` (+ PDF), 48 slides, saved separately. Slides 17–19, 22 and 38 were rebuilt from a source-level audit:
+- 17: module and task architecture.
+- 18: task priorities, queue capacities and memory.
+- 19: preprocessing → Madgwick → gravity compensation → UKF pipeline with parameters and simulation results.
+- 22: flight-phase, crash and emergency state machines with thresholds.
+- 38: 528 host tests broken down by subsystem, plus hardware acceptance criteria.
+
+Slides 16, 20 and 21 were kept. Appendix slide 48 holds the full UKF scenario results. Speaker notes are 569 words (about 4:35).
+
+**Verified:** every parameter and count was checked against the files named in the design summary §13. The 528 total was re-derived by counting `TEST(` in `Tests/unit`. The OOXML validator passes, non-software slides are unchanged apart from page numbers, and the changed slides were inspected visually.
+
+**Not verified / incomplete:** the SoarOS DataBroker is not used (SensorDataHub replaces it). There are no Android screenshots in the repo. The hardware acceptance criteria are plans, and the timing figures are estimates.
+
