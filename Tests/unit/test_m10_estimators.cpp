@@ -25,6 +25,7 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdint>
+#include <utility>
 #include <vector>
 
 #include "TestFramework.hpp"
@@ -630,11 +631,17 @@ std::vector<FusionEvent> stream(uint32_t t0, uint32_t gnssDelayMs)
             out.push_back(v);
         }
     }
-    // deliver in delivery order (stable for equal stamps)
-    std::stable_sort(out.begin(), out.end(), [t0](const FusionEvent& x, const FusionEvent& y) {
-        return static_cast<uint32_t>(x.tDel - t0) < static_cast<uint32_t>(y.tDel - t0);
-    });
-    return out;
+    // deliver in delivery order, keeping generation order for equal stamps. std::sort on an explicit
+    // (delivery time, index) key instead of std::stable_sort: stable_sort's temporary buffer comes from
+    // the nothrow operator new, which the allocation-counting operator delete in another test file of
+    // this single test binary does not pair with (ASan alloc-dealloc-mismatch).
+    std::vector<std::pair<uint32_t, size_t>> key(out.size());
+    for (size_t i = 0; i < out.size(); ++i) key[i] = {static_cast<uint32_t>(out[i].tDel - t0), i};
+    std::sort(key.begin(), key.end());
+    std::vector<FusionEvent> sorted;
+    sorted.reserve(out.size());
+    for (const auto& k : key) sorted.push_back(out[k.second]);
+    return sorted;
 }
 
 void runFe(FeD& fe, const std::vector<FusionEvent>& s)

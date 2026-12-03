@@ -5,11 +5,14 @@
  *   m10_bench run <scenario> <seed> [set]            one run, metrics to stdout
  *   m10_bench mc <set> <seedFrom> <seedTo> <shard> <nShards> <out.csv> [scenarioFilter]
  *   m10_bench traces <scenario> <seed> <out.csv> [set]
- *   m10_bench tune <out.csv> <shard> <nShards>       covariance tuning on TUNING seeds only
+ *   m10_bench tune <out.csv> <shard> <nShards>       covariance tuning, round 1 (TUNING seeds only)
+ *   m10_bench tune2 <out.csv> <shard> <nShards>      tuning round 2: baro-bias walk, GNSS-height floor
  *   m10_bench perf <out.csv>                         host timing, operation counts, object sizes
+ *   m10_bench reftrace <out.csv>                     event/state trace for the NumPy reference
  *
- * Sets: main (A-E + ablations), timing (delayed-measurement policies), redundant (reserved).
- * Seeds: development 1-9, tuning 1000-1019, held-out 5000-5099 (see M10_ESTIMATOR_VALIDATION_REPORT.md).
+ * Sets: main (A-E + ablations), timing (delayed-measurement policies), redundant (production voter path),
+ *       bank, noise, bias (sensitivity sweeps).
+ * Seeds: development 1-99, tuning 1000-1009, held-out 5000-5099 (see M10_ESTIMATOR_VALIDATION_REPORT.md).
  * Output is long-format CSV: scenario,category,seed,candidate,metric,value
  */
 #include <algorithm>

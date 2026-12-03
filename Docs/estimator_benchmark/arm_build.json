@@ -1,0 +1,185 @@
+{
+  "compiler": "arm-none-eabi-g++ (15:13.2.rel1-2) 13.2.1 20231009",
+  "flags": "-std=c++17 -O2 -mcpu=cortex-m7 -mthumb -mfpu=fpv5-d16 -mfloat-abi=hard -fno-exceptions -fno-rtti -fstack-usage -ffunction-sections -fdata-sections -Wall -Wextra",
+  "target": "STM32H743 (Cortex-M7, FPv5-D16 double-precision FPU)",
+  "note": "Compiler-reported sizes / static stack only. Not executed on hardware; no timing measured on target.",
+  "code_bytes_by_estimator": {
+    "C_lkf4_float": 2540,
+    "C_lkf4_double": 3616,
+    "D_eskf15_float": 13904,
+    "E_eskf16_float": 14132,
+    "E_eskf16_double": 14168,
+    "frontend_replay_eskf16_float": 2552,
+    "math_helpers_all_instantiations": 4908
+  },
+  "static_ram_bytes": {
+    "_ZL5gFe16": 24368,
+    "_ZL8gEskf16D": 2912,
+    "_ZL8gEskf16F": 1712,
+    "_ZL8gEskf15F": 1592,
+    "_ZL5gLkfD": 552,
+    "_ZL5gLkfF": 464
+  },
+  "worst_static_stack_frames": {
+    "C_lkf4_float": {
+      "function": "void pg::m10::BiasAwareVerticalLkf<T>::propagate(T, bool) [with T = float]",
+      "bytes": 336,
+      "qualifier": "static"
+    },
+    "C_lkf4_double": {
+      "function": "void pg::m10::BiasAwareVerticalLkf<T>::propagate(T, bool) [with T = double]",
+      "bytes": 608,
+      "qualifier": "static"
+    },
+    "D_eskf15_float_propagate": {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::propagate(T, bool) [with T = float; bool kBaroBias = false]",
+      "bytes": 3856,
+      "qualifier": "static"
+    },
+    "E_eskf16_float_propagate": {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::propagate(T, bool) [with T = float; bool kBaroBias = true]",
+      "bytes": 4344,
+      "qualifier": "static"
+    },
+    "E_eskf16_double_propagate": {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::propagate(T, bool) [with T = double; bool kBaroBias = true]",
+      "bytes": 8616,
+      "qualifier": "static"
+    },
+    "frontend_replay": {
+      "function": "pg::m10::ApplyResult pg::m10::FusionFrontEnd<Filter, kLog, kSnap>::replay(const pg::m10::FusionEvent&) [with Filter = pg::m10::ErrorStateKf<float, true>; unsigned int kLog = 192; unsigned int kSnap = 8]",
+      "bytes": 3600,
+      "qualifier": "static"
+    }
+  },
+  "top_stack_frames": [
+    {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::discretise(T, bool, const V&, const V&, Mat&, Mat&) const [with T = double; bool kBaroBias = true]",
+      "bytes": 12464,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::propagate(T, bool) [with T = double; bool kBaroBias = true]",
+      "bytes": 8616,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::discretise(T, bool, const V&, const V&, Mat&, Mat&) const [with T = float; bool kBaroBias = true]",
+      "bytes": 6264,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::discretise(T, bool, const V&, const V&, Mat&, Mat&) const [with T = float; bool kBaroBias = false]",
+      "bytes": 5520,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::propagate(T, bool) [with T = float; bool kBaroBias = true]",
+      "bytes": 4344,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::ErrorStateKf<T, kBaroBias>::propagate(T, bool) [with T = float; bool kBaroBias = false]",
+      "bytes": 3856,
+      "qualifier": "static"
+    },
+    {
+      "function": "pg::m10::ApplyResult pg::m10::FusionFrontEnd<Filter, kLog, kSnap>::replay(const pg::m10::FusionEvent&) [with Filter = pg::m10::ErrorStateKf<float, true>; unsigned int kLog = 192; unsigned int kSnap = 8]",
+      "bytes": 3600,
+      "qualifier": "static"
+    },
+    {
+      "function": "bool pg::m10::josephScalarUpdate(MatT<T, N, N>&, VecT<T, N>&, const size_t (&)[NNZ], const T (&)[NNZ], T, T, T*, T*) [with T = double; unsigned int N = 16; unsigned int NNZ = 1]",
+      "bytes": 2480,
+      "qualifier": "static"
+    },
+    {
+      "function": "bool pg::m10::josephScalarUpdate(MatT<T, N, N>&, VecT<T, N>&, const size_t (&)[NNZ], const T (&)[NNZ], T, T, T*, T*) [with T = double; unsigned int N = 16; unsigned int NNZ = 2]",
+      "bytes": 2480,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::josephGeneralGain(MatT<T, N, N>&, const T (&)[N], const T (&)[N], T) [with T = double; unsigned int N = 16]",
+      "bytes": 2344,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::FusionFrontEnd<Filter, kLog, kSnap>::snapshotIfDue() [with Filter = pg::m10::ErrorStateKf<float, true>; unsigned int kLog = 192; unsigned int kSnap = 8]",
+      "bytes": 1752,
+      "qualifier": "static"
+    },
+    {
+      "function": "bool pg::m10::josephScalarUpdate(MatT<T, N, N>&, VecT<T, N>&, const size_t (&)[NNZ], const T (&)[NNZ], T, T, T*, T*) [with T = float; unsigned int N = 16; unsigned int NNZ = 1]",
+      "bytes": 1256,
+      "qualifier": "static"
+    },
+    {
+      "function": "bool pg::m10::josephScalarUpdate(MatT<T, N, N>&, VecT<T, N>&, const size_t (&)[NNZ], const T (&)[NNZ], T, T, T*, T*) [with T = float; unsigned int N = 16; unsigned int NNZ = 2]",
+      "bytes": 1256,
+      "qualifier": "static"
+    },
+    {
+      "function": "void pg::m10::josephGeneralGain(MatT<T, N, N>&, const T (&)[N], const T (&)[N], T) [with T = float; unsigned int N = 16]",
+      "bytes": 1192,
+      "qualifier": "static"
+    },
+    {
+      "function": "bool pg::m10::josephScalarUpdate(MatT<T, N, N>&, VecT<T, N>&, const size_t (&)[NNZ], const T (&)[NNZ], T, T, T*, T*) [with T = float; unsigned int N = 15; unsigned int NNZ = 2]",
+      "bytes": 1128,
+      "qualifier": "static"
+    }
+  ],
+  "analytical": {
+    "C_lkf4": {
+      "state_dim": 4,
+      "predict_macs": 148,
+      "scalar_update_macs": 64,
+      "predict_us_64MHz_float_est_range": [
+        6.9,
+        13.9
+      ],
+      "scalar_update_us_64MHz_float_est_range": [
+        3.0,
+        6.0
+      ],
+      "cpu_load_percent_64MHz_float_est_range": [
+        0.1,
+        0.2
+      ]
+    },
+    "D_eskf15": {
+      "state_dim": 15,
+      "predict_macs": 17075,
+      "scalar_update_macs": 825,
+      "predict_us_64MHz_float_est_range": [
+        800.4,
+        1600.8
+      ],
+      "scalar_update_us_64MHz_float_est_range": [
+        38.7,
+        77.3
+      ],
+      "cpu_load_percent_64MHz_float_est_range": [
+        8.5,
+        17.0
+      ]
+    },
+    "E_eskf16": {
+      "state_dim": 16,
+      "predict_macs": 20680,
+      "scalar_update_macs": 928,
+      "predict_us_64MHz_float_est_range": [
+        969.4,
+        1938.8
+      ],
+      "scalar_update_us_64MHz_float_est_range": [
+        43.5,
+        87.0
+      ],
+      "cpu_load_percent_64MHz_float_est_range": [
+        10.3,
+        20.5
+      ]
+    }
+  }
+}

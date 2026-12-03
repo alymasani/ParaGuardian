@@ -44,6 +44,7 @@
 #include <cstdint>
 #include <functional>
 #include <string>
+#include <utility>
 #include <vector>
 
 #include "Algorithms/Navigation/Experimental/M10Fusion.hpp"
@@ -876,10 +877,24 @@ private:
         }
         const uint32_t off = sc_.timing.clockOffsetMs;
         auto key = [off](uint32_t t) { return static_cast<uint32_t>(t - off); };   // unwrap for sorting
-        std::stable_sort(out.events.begin(), out.events.end(),
-                         [&](const pg::m10::FusionEvent& a, const pg::m10::FusionEvent& b) { return key(a.tDel) < key(b.tDel); });
-        std::stable_sort(out.lidar.begin(), out.lidar.end(),
-                         [&](const LidarEvent& a, const LidarEvent& b) { return key(a.tDel) < key(b.tDel); });
+        stableByDelivery(out.events, key);
+        stableByDelivery(out.lidar, key);
+    }
+
+    /// Same order as std::stable_sort on delivery time, built with std::sort on a (time, index) key.
+    /// std::stable_sort's temporary buffer uses the nothrow operator new, which does not pair with the
+    /// allocation-counting operator delete another file of the host test binary defines (ASan reports
+    /// alloc-dealloc-mismatch), so it is avoided here.
+    template <class E, class K>
+    static void stableByDelivery(std::vector<E>& v, const K& key)
+    {
+        std::vector<std::pair<uint32_t, size_t>> ix(v.size());
+        for (size_t i = 0; i < v.size(); ++i) ix[i] = {key(v[i].tDel), i};
+        std::sort(ix.begin(), ix.end());
+        std::vector<E> s;
+        s.reserve(v.size());
+        for (const auto& k : ix) s.push_back(v[k.second]);
+        v.swap(s);
     }
 
     Scenario sc_;
